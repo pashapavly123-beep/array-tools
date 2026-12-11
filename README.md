@@ -56,7 +56,7 @@
 4. Запустите утилиту с числами в качестве аргументов.
 
 ```bash
-git clone https://github.com/<username>/array-tools.git
+git clone https://github.com/pashapavly123-beep/array-tools.git
 cd array-tools
 python array_tools.py 4 8 15 16 23 42
 ```
